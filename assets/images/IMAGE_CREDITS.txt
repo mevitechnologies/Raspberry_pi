@@ -1,0 +1,7 @@
+Local WebP images: AI-generated educational visuals, not photographs or exact PCB layout. The pin reference SVG is original and generated from pins.js. Real online photograph sources:
+Pi 3 Model B+: Raspberry Pi Foundation, Wikimedia Commons, license and source: https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_Model_B%2B.jpg
+Pi 4 Model B: Laserlicht, Wikimedia Commons, license and source: https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg
+Pi 5: Suyash Dwivedi, Wikimedia Commons, license and source: https://commons.wikimedia.org/wiki/File:Raspberry_Pi5_8GB_Top_View_(1).jpg
+Hardware reference: https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
+
+12 additional photo-style WebP images: generated using OpenAI image generation for the Mevi tutorial, cropped from a 3×4 image sheet. Not documentary images; pin count, component markings and PCB layout may differ from actual parts. Use the exact diagrams and official documentation for electrical connections.
